@@ -1,0 +1,25 @@
+Enter Name: Enter ID: The Name is: Alice
+The ID is: 1
+Enter Name: Enter ID: The Name is: Bob
+The ID is: 2
+The ID is not Same
+Enter Licence_Number: Enter Rating (1-5): Enter Distance (in Km): Licence_Number: 101
+Rating: 5
+Distance: 20 Km/hr
+The Fare is: 1000
+The Driver is best
+Enter Licence_Number: Enter Rating (1-5): Enter Distance (in Km): Licence_Number: 102
+Rating: 4
+Distance: 30 Km/hr
+The Fare is: 1000
+The Driver is a bit best
+Driver 1 is Best
+Enter Fare: Enter Bonus: Enter Ride Type (Economy/Bussiness/First_Class): Fare is: 100
+Bonus is: 0
+Ride Type: Economy
+The Ride Type is: Economy
+Enter Fare: Enter Bonus: Enter Ride Type (Economy/Bussiness/First_Class): Fare is: 200
+Bonus is: 0
+Ride Type: First_Class
+The Ride Type is: First_Class
+Not Same
