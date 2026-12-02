@@ -1,13 +1,59 @@
-Create and manage Users, Drivers, and Riders.
+# Ride Management System (C++)
 
-Set and get driver and rider details.
+Object-oriented ride modeling and operator-overloading exercise.
 
-Calculate fare based on distance for drivers.
+![Language](https://img.shields.io/badge/Project-C%2B%2B-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
 
-Compare driver ratings using overloaded >, <, and == operators.
+## Features
 
-Compare rider fares using overloaded == operator.
+- User ID equality.
+- driver rating comparisons.
+- distance-based fare tiers.
+- rider type and fare comparison.
+- virtual setters and getters..
 
-Set ride types for riders: Economy, Bussiness, First_Class.
+## Architecture
 
-Polymorphic Setter() and Getter() methods for all classes.
+```mermaid
+flowchart TD
+    User --> Driver
+    User --> Riders
+    Driver --> Compare[Rating and fare tiers]
+    Riders --> Fare[Compare fares]
+```
+
+`5.cpp` defines User, Driver and Riders; main compares two instances of each.
+
+## Getting started
+
+Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
+
+```powershell
+git clone https://github.com/burhanahmad878/Ride-Management-System-C-OOP-Project-.git
+cd Ride-Management-System-C-OOP-Project-
+g++ -std=c++17 5.cpp -o rides.exe
+.\rides.exe
+```
+
+
+## Verification
+
+**Source snapshot result:** Compiled with GCC in C++17 mode.
+
+To reproduce the relevant check (run from the appropriate source directory):
+
+```text
+g++ -std=c++17 5.cpp -o rides.exe
+```
+
+## Limitations and future improvements
+
+Demonstration only; no ride matching, geolocation, persistent users or payment processing. Input validation is limited.
+
+## Author
+
+[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+
+## License
+
+No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
